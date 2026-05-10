@@ -3,7 +3,7 @@
 > **Real-Time 3D Object Detection and Collision Warning System Using LiDAR Point Clouds**
 
 **⚠️ ÖNEMLİ: VERİ SETİ HAKKINDA NOT**
-> Projenin ana veri seti (3D Point Cloud - 5 GB) ve eğitilmiş model ağırlıkları, GitHub'ın dosya boyutu sınırları nedeniyle Hugging Face üzerinde host edilmektedir.
+> Projenin ana veri seti (3D Point Cloud - 5 GB) ve eğitilmiş model ağırlıkları, GitHub'ın dosya boyutu sınırları nedeniyle GOOGLE DRİVE üzerinde host edilmektedir.
 > 
 > **Projeyi çalıştırmak için:**
 > 1. https://drive.google.com/drive/folders/1K5-yXrIvu7-PV3iI5un0MUwyBgisgHlH?usp=sharing       adresine gidin.
