@@ -1,0 +1,30 @@
+# -----------------------------------------------------------
+# LiDARGuard AI - Runtime dependencies
+# -----------------------------------------------------------
+# Core scientific stack
+numpy>=1.23,<2.0
+PyYAML>=6.0
+opencv-python>=4.8
+
+# Visualization
+open3d>=0.17
+
+# GUI
+PyQt5>=5.15
+
+# Dataset (nuScenes)
+nuscenes-devkit>=1.1.11
+pyquaternion>=0.9.9
+Pillow>=9.0
+
+# Deep learning - PointPillars inference (OPTIONAL but recommended)
+# If installation is not feasible (e.g. no MSVC + CUDA on Windows), the
+# project automatically falls back to the ground_truth backend.
+torch>=2.0       ; platform_system != "Darwin"
+# mmengine>=0.10
+# mmcv>=2.1
+# mmdet>=3.2
+# mmdet3d>=1.4
+
+# Dev / tests
+pytest>=7.0

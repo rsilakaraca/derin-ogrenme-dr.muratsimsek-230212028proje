@@ -1,0 +1,8 @@
+__pycache__/
+logs/
+outputs/
+data/
+dataset/
+models/
+*.png
+*.json
